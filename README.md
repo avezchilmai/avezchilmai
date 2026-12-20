@@ -69,52 +69,7 @@
 
 <br/>
 
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=py,bash,js,c,go,powershell,sql&theme=dark" alt="languages"/>
-
-**Platforms and tooling**
-
-<img src="https://skillicons.dev/icons?i=kali,linux,docker,git,wireshark,burpsuite,metasploit,nmap&theme=dark" alt="tools"/>
-
-**AI / ML**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,numpy,pandas,jupyter&theme=dark" alt="ml"/>
-
-<br/>
-
-![Autopsy](https://img.shields.io/badge/Autopsy-0FBF3E?style=for-the-badge&labelColor=070B09)
-![Volatility](https://img.shields.io/badge/Volatility_3-0FBF3E?style=for-the-badge&labelColor=070B09)
-![FTK](https://img.shields.io/badge/FTK_Imager-0FBF3E?style=for-the-badge&labelColor=070B09)
-![Ghidra](https://img.shields.io/badge/Ghidra-0FBF3E?style=for-the-badge&labelColor=070B09)
-![OpenSSL](https://img.shields.io/badge/OpenSSL-0FBF3E?style=for-the-badge&labelColor=070B09)
-![Hashcat](https://img.shields.io/badge/Hashcat-0FBF3E?style=for-the-badge&labelColor=070B09)
-![GPG](https://img.shields.io/badge/GnuPG-0FBF3E?style=for-the-badge&labelColor=070B09)
-![Wazuh](https://img.shields.io/badge/Wazuh-0FBF3E?style=for-the-badge&labelColor=070B09)
-
-</div>
-
-<details>
-<summary><b>Click to expand: arsenal by phase</b></summary>
-<br/>
-
-| Phase | Tools |
-|:--|:--|
-| **Recon** | subfinder, amass, httpx, gau, waybackurls |
-| **Enumeration** | nmap, ffuf, gobuster, nuclei |
-| **Web / API** | Burp Suite, sqlmap, Postman, custom Python scripts |
-| **Active Directory** | BloodHound, Impacket, NetExec, Responder |
-| **Digital forensics** | Autopsy, Sleuth Kit, FTK Imager, Volatility 3, Plaso, Wireshark |
-| **Malware analysis** | Ghidra, strings, YARA, CAPA, PE-bear |
-| **Cryptography** | OpenSSL, GnuPG, Hashcat, John the Ripper, CyberChef, RsaCtfTool |
-| **Adversarial ML** | PyTorch, scikit-learn, Adversarial Robustness Toolbox, Foolbox |
-| **Detection** | Wazuh, Splunk, Sigma, YARA |
-
-*Keep only what you actually use.*
-
-</details>
+<div align="center"><img src="./arsenal.svg" width="100%" alt="Arsenal: 60 tools across languages, platforms, recon, web, AD, forensics, malware analysis, cryptography, adversarial ML and detection"/></div>
 
 <div align="center"><img src="./divider-hex.svg" width="100%" alt=""/></div>
 
@@ -144,16 +99,11 @@
 
 <br/>
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=avezchilmai&show_icons=true&bg_color=070B09&title_color=0FBF3E&text_color=E6F0E9&icon_color=0FBF3E&border_color=1A2E22&ring_color=0FBF3E&include_all_commits=true&count_private=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avezchilmai&layout=compact&bg_color=070B09&title_color=0FBF3E&text_color=E6F0E9&border_color=1A2E22&langs_count=8" alt="top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=avezchilmai&background=070B09&stroke=1A2E22&ring=0FBF3E&fire=0FBF3E&currStreakLabel=0FBF3E&sideLabels=E6F0E9&currStreakNum=E6F0E9&sideNums=0FBF3E&dates=7F9487&border=1A2E22" alt="streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=avezchilmai&bg_color=070B09&color=0FBF3E&line=0FBF3E&point=E6F0E9&area=true&area_color=0FBF3E&hide_border=false&radius=10&title_color=0FBF3E&custom_title=Contribution%20Activity" width="100%" alt="activity graph"/>
+<div align="center"><img src="./analytics.svg" width="100%" alt="Live analytics: contribution graph, streaks, weekly activity, languages and weekday profile, refreshed every 3 hours"/></div>
 
 <br/>
+
+<div align="center">
 
 <img src="./snake-header.svg" width="100%" alt="root@avez_chilmai:~# git log --graph --contributions"/>
 <picture>
