@@ -103,23 +103,7 @@
 
 <br/>
 
-<div align="center">
-
-<img src="./snake-header.svg" width="100%" alt="root@avez_chilmai:~# git log --graph --contributions"/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/avezchilmai/avezchilmai/output/github-snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/avezchilmai/avezchilmai/output/github-snake.svg" width="100%">
-</picture>
-
-</div>
-
-<details>
-<summary><b>Click to expand: auto-generated GitHub trophies</b></summary>
-<br/>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=avezchilmai&theme=matrix&no-frame=true&no-bg=true&margin-w=12&column=7" alt="trophies"/>
-</div>
-</details>
+<div align="center"><img src="./snake.svg" width="100%" alt="Contribution scanner: a snake reads your contribution graph, carves evidence cells, and lists your latest commits"/></div>
 
 <div align="center"><img src="./divider-chain.svg" width="100%" alt=""/></div>
 
