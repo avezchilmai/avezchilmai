@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="52" viewBox="0 0 1000 52">
+<defs><clipPath id="c"><rect x="74" y="0" width="0" height="52"><animate attributeName="width" calcMode="discrete" dur="11s" repeatCount="indefinite" values="0.0;11.4;22.8;34.2;45.6;57.0;68.4;79.8;91.2;102.6;114.0;125.4;136.8;148.2;159.6;171.0;182.4;193.8;205.2;216.6;228.0;239.4;250.8;262.2;273.6;285.0;296.4;307.8;319.2;330.6;342.0;353.4;364.8;376.2;387.6;399.0;410.4;421.8;433.2;444.6;456.0;467.4;478.8;490.2;501.6;513.0;524.4;535.8;547.2;558.6;570.0;581.4;592.8;604.2;615.6;627.0;638.4;920.0;920.0" keyTimes="0.0000;0.0039;0.0079;0.0118;0.0157;0.0196;0.0236;0.0275;0.0314;0.0354;0.0393;0.0432;0.0471;0.0511;0.0550;0.0589;0.0629;0.0668;0.0707;0.0746;0.0786;0.0825;0.0864;0.0904;0.0943;0.0982;0.1021;0.1061;0.1100;0.1139;0.1179;0.1218;0.1257;0.1296;0.1336;0.1375;0.1414;0.1454;0.1493;0.1532;0.1571;0.1611;0.1650;0.1689;0.1729;0.1768;0.1807;0.1846;0.1886;0.1925;0.1964;0.2004;0.2043;0.2082;0.2121;0.2161;0.2200;0.2500;1.0000"/></rect></clipPath>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#0FBF3E" stop-opacity="0"/><stop offset="1" stop-color="#0FBF3E"/></linearGradient></defs>
+<style>text{font-family:'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace}.cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+.sl{animation:sl 5s linear infinite}@keyframes sl{from{transform:translateX(-200px)}to{transform:translateX(1000px)}}</style>
+<rect x=".5" y=".5" width="999" height="51" rx="10" fill="#0C130F" stroke="#1A2E22"/>
+<circle cx="24" cy="26" r="4.5" fill="#E5534B"/><circle cx="42" cy="26" r="4.5" fill="#E0A83A"/><circle cx="60" cy="26" r="4.5" fill="#0FBF3E"/>
+<g clip-path="url(#c)"><text x="76" y="33" font-size="19"><tspan fill="#0FBF3E" font-weight="700">root@avez_chilmai</tspan><tspan fill="#E6F0E9">:~# </tspan><tspan fill="#5FD580">./tls-inspect --pcap handshake.pcap</tspan><tspan class="cur" fill="#0FBF3E"> _</tspan></text></g>
+<text x="976" y="31" text-anchor="end" font-size="11" fill="#7F9487" letter-spacing="1.5">[ 0x04 ]</text>
+
+<g clip-path="url(#r)"><rect class="sl" x="0" y="49" width="200" height="2" fill="url(#s)"/></g>
+<clipPath id="r"><rect x="1" y="1" width="998" height="50" rx="10"/></clipPath>
+</svg>
