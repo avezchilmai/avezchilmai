@@ -1,4 +1,4 @@
-name: Update Snake and Analytics
+name: Update Analytics and Snake
 
 on:
   schedule:
@@ -22,35 +22,18 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # ---------- live analytics dashboard (analytics.svg) ----------
-      - name: Refresh analytics.svg
+      # builds analytics.svg and snake.svg from your real GitHub data
+      - name: Refresh analytics.svg and snake.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/analytics.py "${{ github.repository_owner }}" analytics.svg
 
-      - name: Commit analytics if data changed
+      - name: Commit only if the data changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add analytics.svg
+          git add analytics.svg snake.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh analytics"
+            git commit -m "chore: refresh analytics and snake"
             git push
           fi
-
-      # ---------- contribution snake (brand green #0FBF3E) ----------
-      - name: Generate snake SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#0FBF3E&color_dots=#101a14,#0A3D18,#0A5C20,#0A7A2B,#0B8F2E&color_border=#1A2E22
-            dist/github-snake.svg?color_snake=#0A5C20&color_dots=#eef7f1,#c3ecd0,#8ee0a7,#4fd076,#18b645&color_border=#c3ecd0
-
-      - name: Push snake to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
